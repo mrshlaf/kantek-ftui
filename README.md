@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-# KantinTeknikFTUI
-=======
 # KANTEK FTUI – Kantin Teknik Universitas Indonesia
 
 **Pagi Teknik! Pagi! Pagi! Pagi!**  
@@ -41,7 +38,7 @@ Cari makan murah, enak, dan bisa bikin kuat demo? Di sini tempatnya. Ada ratusan
 ## 🤳 Follow dan Cek Kami!
 
 - **IG**: [@kantinteknik_ftui](https://www.instagram.com/fakultasteknik.ui)
-- **Website**: [kantinteknik.ui.ac.id](https://kantek-ftui.vercel.app/))
+- **Website**: [kantinteknik.ui.ac.id](https://kantek-ftui.vercel.app/)
 - **Lokasi**: Fakultas Teknik Universitas Indonesia, Depok
 
 ---
@@ -54,4 +51,3 @@ KANTEK FTUI, Kantin Teknik UI, makanan murah FTUI, tempat makan mahasiswa UI, ku
 
 ---
 
->>>>>>> 8f31eba6df1fd6a716534f910391b6ac7e2c5787
